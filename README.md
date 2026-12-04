@@ -2,6 +2,14 @@
 
 A small Chromium extension (built for Brave, works in Chrome and Chromium) that puts a short pause in front of distracting sites during your working hours. Instead of the feed, you see your own reflection from last night and your to-dos for today. "Go anyway" is always one click away. Nothing is blocked; the choice just becomes a conscious one.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/pause-dark.png">
+    <img alt="Mindful Pause: before x.com loads, the pause page shows last night's reflection (first sentence highlighted), today's to-dos, and the buttons Back to work, Walk / change place, Later, Edit note and go anyway (example data)" src="docs/pause-light.png" width="640">
+  </picture>
+  <br><sub>The pause page in front of x.com (example data).</sub>
+</p>
+
 ## Why
 
 I built this for myself. I caught myself opening X, LinkedIn, Bluesky or my blog stats by reflex: first thing in the morning with coffee ("how are my posts doing?"), and again every time a task got hard. One quick check pulled in replies and messages, the important work slipped, and the evening ended with the feeling that the day was lost.
@@ -148,3 +156,7 @@ Python helper tests (`unittest`) and Node extension tests (`node --test`). No de
 - [ ] A tab that already showed the site before is untouched: reload it, restart the browser.
 - [ ] `e` opens your note; after saving and switching back, the page shows the change.
 - [ ] Evening: `systemctl --user start mindful-pause-evening.service`, click Reflect, your editor opens on the note.
+
+## License
+
+[MIT](LICENSE)
