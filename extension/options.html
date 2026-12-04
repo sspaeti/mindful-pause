@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>Mindful Pause options</title>
+  <style>
+    body { font: 1rem/1.5 system-ui, sans-serif; max-width: 36rem; margin: 2rem auto; padding: 0 1rem; }
+    label, fieldset { display: block; margin: 1.25rem 0 .25rem; font-weight: 600; }
+    fieldset { border: 0; padding: 0; }
+    fieldset label { display: inline-block; font-weight: normal; margin: 0 .75rem 0 0; }
+    textarea, input[type=text] { width: 100%; font: inherit; box-sizing: border-box; }
+    .help { color: GrayText; font-size: .9rem; margin: .25rem 0; }
+    button { font: inherit; margin-top: 1.5rem; padding: .4rem 1rem; }
+    #status { margin-left: .75rem; }
+  </style>
+</head>
+<body>
+  <h1>Mindful Pause</h1>
+  <p id="state" class="help" role="status"></p>
+  <label for="sites">Sites</label>
+  <textarea id="sites" rows="10" spellcheck="false"></textarea>
+  <p class="help">One domain per line. Prefix with = to match only the domain itself and www, not subdomains.</p>
+
+  <fieldset id="days"><legend>Active days</legend></fieldset>
+
+  <label for="cutoff">Active until (local time)</label>
+  <input id="cutoff" type="time">
+
+  <label for="allow">Go anyway allowance (minutes)</label>
+  <input id="allow" type="number" min="1" max="240" step="1">
+
+  <label for="fallback">Fallback line</label>
+  <input id="fallback" type="text">
+
+  <label for="walk-url">"Walk / change place" opens</label>
+  <input id="walk-url" type="text" spellcheck="false">
+  <p class="help">An http(s) link to open in the tab. Leave empty to just close the tab.</p>
+
+  <div><button id="save" type="button">Save</button><span id="status" role="status"></span></div>
+  <script type="module" src="src/options.js"></script>
+</body>
+</html>

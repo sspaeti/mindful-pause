@@ -1,0 +1,8 @@
+[Unit]
+Description=Mindful Pause evening reflection reminder
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -I %h/.local/lib/mindful-pause/mindful_pause/evening.py
+# A never-dismissed notification must not block the next day's run.
+TimeoutStartSec=4h

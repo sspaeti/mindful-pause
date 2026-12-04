@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Mindful Pause",
+  "version": "0.2.0",
+  "description": "A short pause before distracting sites in the morning.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAn6J99jSs6yjRKehbl8B188x65OUR0T6pvq/BnLy3P7EUQsgNXxxZOxTDf30NhL4J2wqa9/IcVpkdx+syTWtrqJg8TUsmEWgF12YooUoNOSDU0BGyiZZE7mDh5bQe/s3xrlygnxKRsoUgEKatIeTImdIS3GOs7+6oK6owRY77EbbSXEm0TN6Qv4w9KNc83h/5PSypuXPygiww8lo0AhBcyv8d7qCRKKvJHvHln8y/Zc2S5Pa/hdGBpGANdN02+6MlQvNaMvbzC7QESLEAjA/PfFBwD3rnVVv5WB4Mrmz5lBIVD6m1ZYU5RPO2X1abS0otD31DbDcs8kHA+WJ+/pmP6wIDAQAB",
+  "permissions": ["declarativeNetRequest", "storage", "alarms", "nativeMessaging", "tabs", "webNavigation", "browsingData"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "options_page": "options.html",
+  "web_accessible_resources": [{ "resources": ["pause.html"], "matches": ["<all_urls>"] }]
+}

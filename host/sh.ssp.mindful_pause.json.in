@@ -1,0 +1,7 @@
+{
+  "name": "sh.ssp.mindful_pause",
+  "description": "Mindful Pause helper",
+  "path": "@HOST_PATH@",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://@EXT_ID@/"]
+}

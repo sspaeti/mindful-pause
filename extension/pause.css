@@ -1,0 +1,31 @@
+:root { color-scheme: light dark; --bg: #fbfaf7; --fg: #222; --muted: #6b6b6b; --line: #cfcac0; --accent: #2f6f5e;
+  --card: #f3ead2; --card-edge: #c9a447; --lead: #6b3d10; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #181a1b; --fg: #e4e2dc; --muted: #9a9a94; --line: #3a3d3f; --accent: #7fc4ae;
+    --card: #2a2620; --card-edge: #b8923a; --lead: #f0c77a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 1.1rem/1.6 system-ui, sans-serif; }
+main { max-width: 36rem; margin: 0 auto; padding: 14vh 1.25rem 4rem; text-align: center; }
+h1 { font-size: 1.5rem; font-weight: 600; margin: 0 0 2rem; }
+.label { color: var(--muted); margin: 1.5rem 0 .5rem; }
+.muted { color: var(--muted); }
+/* Your own words: a card, not just a message. */
+#reflection { background: var(--card); border-left: 4px solid var(--card-edge); border-radius: .6rem;
+  padding: 1rem 1.25rem; margin: 0 0 1.5rem; text-align: left; }
+#reflection .label { margin-top: 0; }
+blockquote { margin: 0; padding: 0; white-space: pre-wrap; font-size: 1.15rem; }
+blockquote .lead { display: block; color: var(--lead); font-size: 1.3rem; font-weight: 650; margin-bottom: .35rem; }
+#fallback { margin: 0; }
+ul { list-style: none; padding: 0; margin: 0 0 .5rem; }
+li { padding: .15rem 0; }
+li.first { font-weight: 600; }
+li.task input { margin: 0 .5rem 0 0; vertical-align: -0.1em; accent-color: var(--accent); }
+.buttons { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; margin-top: 2.5rem; }
+button { font: inherit; color: var(--fg); background: transparent; border: 1px solid var(--line); border-radius: .5rem; padding: .6rem 1.1rem; cursor: pointer; }
+button:hover, button:focus-visible { border-color: var(--accent); outline: none; }
+#back { border-color: var(--accent); color: var(--accent); }
+kbd { font: .75em ui-monospace, monospace; color: var(--muted); border: 1px solid var(--line); border-radius: .25rem; padding: 0 .3em; margin-left: .35em; }
+button.quiet { border-color: transparent; color: var(--muted); font-size: .95rem; margin-top: 1rem; padding: .3rem .6rem; }
+a { color: var(--muted); font-size: .95rem; }
+[hidden] { display: none !important; }
